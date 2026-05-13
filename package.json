@@ -1,0 +1,76 @@
+{
+  "name": "@swift-man/react-native-skia-background-effects",
+  "version": "0.1.0",
+  "description": "Skia-powered animated background effects for React Native and Expo",
+  "license": "MIT",
+  "author": "swift-man",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/swift-man/react-native-skia-background-effects.git"
+  },
+  "bugs": {
+    "url": "https://github.com/swift-man/react-native-skia-background-effects/issues"
+  },
+  "homepage": "https://github.com/swift-man/react-native-skia-background-effects#readme",
+  "keywords": [
+    "react-native",
+    "expo",
+    "skia",
+    "shader",
+    "background",
+    "effects",
+    "animation"
+  ],
+  "source": "./src/index.ts",
+  "react-native": "./src/index.ts",
+  "main": "./dist/index.js",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "react-native": "./src/index.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist",
+    "README.md",
+    "LICENSE",
+    "package.json"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rimraf dist",
+    "example:android": "npm --prefix ./example run android",
+    "example:ios": "npm --prefix ./example run ios",
+    "example:start": "npm --prefix ./example run start",
+    "example:web": "npm --prefix ./example run web",
+    "example:setup:web": "npm --prefix ./example run setup:web",
+    "prepare": "npm run build",
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@shopify/react-native-skia": ">=2.0.0",
+    "react": ">=19",
+    "react-native": ">=0.79",
+    "react-native-reanimated": ">=4.0.0"
+  },
+  "devDependencies": {
+    "@shopify/react-native-skia": "2.2.12",
+    "@types/react": "~19.1.0",
+    "react": "19.1.0",
+    "react-native": "0.81.5",
+    "react-native-reanimated": "~4.1.1",
+    "rimraf": "6.1.3",
+    "typescript": "~5.9.2"
+  },
+  "packageManager": "npm@10.8.2"
+}
