@@ -1,0 +1,70 @@
+version: 1
+
+review:
+  include:
+    - "src/**/*.ts"
+    - "src/**/*.tsx"
+    - "example/**/*.ts"
+    - "example/**/*.tsx"
+    - "example/**/*.js"
+    - "example/*.js"
+    - "*.json"
+    - "example/*.json"
+    - "*.md"
+    - "example/*.md"
+
+  exclude:
+    # dependency / build output
+    - "node_modules/**"
+    - "example/node_modules/**"
+    - "dist/**"
+    - "build/**"
+    - "coverage/**"
+    - ".expo/**"
+    - "example/.expo/**"
+    - "web-build/**"
+    - "example/web-build/**"
+    - ".turbo/**"
+    - ".next/**"
+    - ".cache/**"
+
+    # generated files
+    - "**/*.generated.ts"
+    - "**/*.generated.tsx"
+    - "**/*.generated.js"
+    - "**/*.d.ts"
+    - "**/Generated/**"
+
+    # resources
+    - "**/*.png"
+    - "**/*.jpg"
+    - "**/*.jpeg"
+    - "**/*.gif"
+    - "**/*.webp"
+    - "**/*.svg"
+    - "**/*.ico"
+    - "**/*.pdf"
+    - "**/*.mp4"
+    - "**/*.mov"
+    - "**/*.wasm"
+
+    # lock files
+    - "package-lock.json"
+    - "example/package-lock.json"
+    - "yarn.lock"
+    - "pnpm-lock.yaml"
+    - "bun.lockb"
+
+    # docs / generated API output
+    - "CHANGELOG.md"
+    - "docs/**"
+    - "api/**"
+
+  always_review:
+    - ".reviewbot.yml"
+    - "README.md"
+    - "package.json"
+    - "tsconfig.json"
+    - "tsconfig.build.json"
+    - "src/**/*.ts"
+    - "src/**/*.tsx"
